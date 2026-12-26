@@ -1,0 +1,23 @@
+{
+  "name": "redux",
+  "version": "1.0.0",
+  "description": "This is a mock redux for my learning purpose.",
+  "keywords": [
+    "Javascript"
+  ],
+  "homepage": "https://github.com/agent-arjun/redux#readme",
+  "bugs": {
+    "url": "https://github.com/agent-arjun/redux/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agent-arjun/redux.git"
+  },
+  "license": "ISC",
+  "author": "Arjun",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
